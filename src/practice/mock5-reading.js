@@ -102,7 +102,7 @@ F — How, finally, should success be judged? Counting surviving corals is the e
           ],
           answer: "B" },
         { n: 25, type: "multiselect", group: "crit", answer: "D" },
-        { n: 26, type: "gap", prompt: "What yearly event provides researchers with enormous numbers of coral eggs?", note: "NO MORE THAN TWO WORDS", answer: ["spawning", "mass spawning", "coral spawning", "the spawning"] },
+        { n: 26, type: "gap", rubric: "Complete the sentence below. Write NO MORE THAN TWO WORDS from the text for the answer.", prompt: "Researchers collect enormous numbers of coral eggs during a yearly ______.", note: "NO MORE THAN TWO WORDS", answer: ["spawning", "mass spawning", "coral spawning", "the spawning"] },
       ],
     },
     {
